@@ -1,0 +1,9 @@
+[Unicorn Hunt-2016](http://unicornhunt.in/) is a joint initiative of BREW and [Dreamwallets](https://www.dreamwallets.com). The competition focuses on hunting ideas that are at an embryonic stage present within colleges, incubation centers, cafes or anywhere around us. The competition will begin with unleashing the hidden potential by registering ideas from 3rd March upto 31st March from all over India.
+
+Among the registered ideas, the jury will select 50 ideas out of which top 15 ideas will be chosen jointly on the basis of our experts review and Social Media Voting which will begin from 2nd April- 10th April. These selected ideas will be getting the chance to showcase their business plan in front of the esteemed jury panel which will include the who's who of the industry.
+
+RAIN will be providing an angel funding of upto Rs Five Million to top five ideas on merit basis. Also among the top 15 ideas, ten ideas will be selected to raise funds via crowdfunding platform www.dreamwallets.com. Dreamwallets will give 10,000 crowdfunding credits to the selected ten teams. The Unicorn Hunt-2016 will avail the cash prize of Rs 50,000, Rs 30,000 and Rs 20,000 to the first, second and third prize winners respectively.
+
+"Many of us have great ideas which do not get shaped up due to reasons such as lack of directional mentorship or sufficient funds. By this initiative, we wish to give those ideas a platform to flourish", says Nikhil, founder & CEO, Dreamwallets. Nikhil is a professional Chartered Accountant and MBA from NMIMS, Mumbai. 
+
+Dream Wallets (DW) is an online crowd fundraising portal. The platform facilitates running of online campaign/s focusing on an idea/concept/product across different categories while BREW helps promoters and managers to improve their productivity through multiple endeavors and also serves as an incubation centre. 
